@@ -1,0 +1,11 @@
+{
+  "name": "adapt-auth-django",
+  "version": "0.1.0",
+  "description": "Django SSO authentication plugin for Adapt Authoring Tool",
+  "main": "index.js",
+  "keywords": ["adapt-auth", "django", "sso"],
+  "dependencies": {
+    "jsonwebtoken": "^8.5.1",
+    "axios": "^0.24.0"
+  }
+}

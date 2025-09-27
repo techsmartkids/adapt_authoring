@@ -1,0 +1,12 @@
+{
+  "django_api_url": "http://localhost:8000/api",
+  "jwt_secret": "your-shared-secret-key-here",
+  "token_expiry_minutes": 15,
+  "create_missing_users": true,
+  "default_roles": ["CourseCreator"],
+  "user_field_mapping": {
+    "email": "email",
+    "firstName": "first_name",
+    "lastName": "last_name"
+  }
+}
